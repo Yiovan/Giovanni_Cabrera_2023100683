@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Ganado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <header class="bg-green-700 text-white p-4 text-center">
+        <h1 class="text-2xl font-bold">Tienda de Ganado</h1>
+    </header>
+
+    <main class="p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Ternero -->
+        <div class="bg-white rounded-lg shadow p-4">
+            <img src="{{ url_for('static', filename='images/ternero.png') }}" alt="Ternero" class="rounded w-full h-48 object-cover">
+            <h2 class="text-xl font-semibold mt-2">Ternero A</h2>
+            <p class="text-gray-700">Tipo: ternero</p>
+            <p class="text-gray-700">Cantidad: 5</p>
+            <p class="text-green-700 font-bold">$350</p>
+            <a href="{{ url_for('detalle_lote', id=1) }}" class="mt-2 inline-block bg-green-700 text-white px-4 py-2 rounded hover:bg-green-800">Ver Detalle</a>
+        </div>
+
+        <!-- Novillito -->
+        <div class="bg-white rounded-lg shadow p-4">
+            <img src="{{ url_for('static', filename='images/novillito.png') }}" alt="Novillito" class="rounded w-full h-48 object-cover">
+            <h2 class="text-xl font-semibold mt-2">Novillito B</h2>
+            <p class="text-gray-700">Tipo: novillito</p>
+            <p class="text-gray-700">Cantidad: 3</p>
+            <p class="text-green-700 font-bold">$500</p>
+            <a href="{{ url_for('detalle_lote', id=2) }}" class="mt-2 inline-block bg-green-700 text-white px-4 py-2 rounded hover:bg-green-800">Ver Detalle</a>
+        </div>
+
+        <!-- Toro -->
+        <div class="bg-white rounded-lg shadow p-4">
+            <img src="{{ url_for('static', filename='images/toro.png') }}" alt="Toro" class="rounded w-full h-48 object-cover">
+            <h2 class="text-xl font-semibold mt-2">Toro C</h2>
+            <p class="text-gray-700">Tipo: toro</p>
+            <p class="text-gray-700">Cantidad: 1</p>
+            <p class="text-green-700 font-bold">$1200</p>
+            <a href="{{ url_for('detalle_lote', id=3) }}" class="mt-2 inline-block bg-green-700 text-white px-4 py-2 rounded hover:bg-green-800">Ver Detalle</a>
+        </div>
+
+        <!-- Vaca -->
+        <div class="bg-white rounded-lg shadow p-4">
+            <img src="{{ url_for('static', filename='images/vaca.png') }}" alt="Vaca" class="rounded w-full h-48 object-cover">
+            <h2 class="text-xl font-semibold mt-2">Vaca D</h2>
+            <p class="text-gray-700">Tipo: vaca</p>
+            <p class="text-gray-700">Cantidad: 2</p>
+            <p class="text-green-700 font-bold">$900</p>
+            <a href="{{ url_for('detalle_lote', id=4) }}" class="mt-2 inline-block bg-green-700 text-white px-4 py-2 rounded hover:bg-green-800">Ver Detalle</a>
+        </div>
+
+        <!-- Vaquillona -->
+        <div class="bg-white rounded-lg shadow p-4">
+            <img src="{{ url_for('static', filename='images/vaquillona.png') }}" alt="Vaquillona" class="rounded w-full h-48 object-cover">
+            <h2 class="text-xl font-semibold mt-2">Vaquillona E</h2>
+            <p class="text-gray-700">Tipo: vaquillona</p>
+            <p class="text-gray-700">Cantidad: 4</p>
+            <p class="text-green-700 font-bold">$750</p>
+            <a href="{{ url_for('detalle_lote', id=5) }}" class="mt-2 inline-block bg-green-700 text-white px-4 py-2 rounded hover:bg-green-800">Ver Detalle</a>
+        </div>
+    </main>
+
+    <footer class="bg-gray-800 text-white p-4 text-center">
+        <a href="{{ url_for('contacto') }}" class="hover:underline">Contacto</a>
+    </footer>
+
+</body>
+</html>
